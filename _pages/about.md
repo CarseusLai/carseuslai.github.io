@@ -12,6 +12,8 @@ redirect_from:
 
 # <span class="lang-zh">關於我</span> <span class="lang-en">About Me</span>
 
+**Principal Engineer · Firmware Team Lead | AI Agent × Audio DSP × Firmware Architecture**
+
 投入 **AI Agent 開發**，自行設計多模型 AI Agent 框架（意圖路由、以 hook 程式強制執行規則、模型失敗自動切換）並整合進實際韌體開發流程，提升開發效率與決策品質。擅長**音頻（類比／數位）訊號處理**與**嵌入式系統開發**，涵蓋擴大機、會議喇叭、工業感測器（振動／電流）等產品線，具備從架構設計到量產導入的跨部門協作與系統除錯能力，目前帶領韌體團隊。國立台北科技大學自動化所碩士。
 {: .lang-zh}
 
@@ -40,7 +42,7 @@ Principal Engineer leading a firmware team, working across **AI agent developmen
 .greedy-nav__toggle,.greedy-nav button{color:#e8dcf0;}
 .author__name{color:#2b1733;}
 .author__bio{color:#6C3483;font-weight:700;font-size:1.6em;letter-spacing:.02em;margin:2px 0 .5em;}
-.author__urls li:first-child{border-bottom:1px solid #d9c9e6;padding-bottom:12px;margin-bottom:12px;}
+.author__urls li:first-child{display:none;} /* same as the CV: the full LinkedIn headline sits at the top of About Me, so the sidebar does not repeat its second half */
 .page__content{font-size:1.1em;line-height:1.7;}
 .page__content p{max-width:72ch;}
 .page__content h1,.page__content h2{color:#3a2348;font-weight:700;border-bottom:2px solid #cdb8de;padding-bottom:6px;margin-top:34px;}
